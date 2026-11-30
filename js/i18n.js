@@ -28,10 +28,9 @@ const translations = {
     "nav.cta": "Objednať sa",
     "nav.menu": "Menu",
 
-    "hero.lead": "Psychologické konzultácie s dospelými a dospievajúcimi, ktorí chcú podporiť svoje duševné zdravie",
+    "hero.lead": "Psychologické konzultácie s dospelými a dospievajúcimi, ktorí chcú podporiť svoje duševné zdravie, osobne aj online.",
     "hero.cta1": "Objednať sa",
     "hero.cta2": "Ako pracujem",
-    "hero.badge2": "Osobne aj online",
     "hero.portraitAlt": "Portrét – Mgr. Táňa Garajová, PhD.",
 
     "quote.label": "Citát",
@@ -138,10 +137,9 @@ const translations = {
     "nav.cta": "Book a session",
     "nav.menu": "Menu",
 
-    "hero.lead": "Psychological counselling for adults and adolescents who wish to support their mental health",
+    "hero.lead": "Psychological counselling for adults and adolescents who wish to support their mental health, in person and online.",
     "hero.cta1": "Book a session",
     "hero.cta2": "How I work",
-    "hero.badge2": "In person & online",
     "hero.portraitAlt": "Portrait – Táňa Garajová, PhD",
 
     "quote.label": "Quote",

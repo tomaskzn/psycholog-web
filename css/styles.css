@@ -299,19 +299,7 @@ body.nav-open { overflow: hidden; }
 }
 .hero-quote cite { font-style: normal; font-size: .85rem; color: var(--accent-text); letter-spacing: .04em; }
 
-.hero-buttons { display: flex; flex-wrap: wrap; gap: .75rem; margin: 0 0 1.25rem; }
-
-.hero-badges {
-  list-style: none; margin: 0; padding: 0;
-  display: flex; flex-wrap: wrap; gap: .4rem 1.25rem;
-  font-size: .88rem; color: var(--ink-soft);
-}
-.hero-badges li { display: flex; align-items: center; gap: .45rem; }
-.hero-badges li::before {
-  content: ""; width: 6px; height: 6px; flex: none;
-  background: var(--accent);
-  border-radius: 50%;
-}
+.hero-buttons { display: flex; flex-wrap: wrap; gap: .75rem; margin: 0; }
 
 /* Hero load-in: a single gentle fade */
 .js .hero-text, .js .hero-visual, .js .hero-actions { animation: heroIn 1.2s var(--ease) both; }
