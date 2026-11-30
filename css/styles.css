@@ -25,8 +25,9 @@
   --sand-200: #e8dcc6;
   --sand-300: #d9c7a8;
 
-  --font-head: "Bricolage Grotesque", "Inter", system-ui, sans-serif;
-  --font-name: "Lora", Georgia, serif;
+  /* One typeface for the whole site */
+  --font-head: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-name: var(--font-head);
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 
   --radius-sm: 10px;
@@ -279,14 +280,8 @@ body.nav-open { overflow: hidden; }
 }
 
 .hero-inner { display: grid; gap: 3rem; align-items: center; }
-/* Name (hero + logo) in a warm serif */
-.hero h1 { font-family: var(--font-name); font-weight: 500; font-size: clamp(2.1rem, 4.8vw, 3.5rem); letter-spacing: -.02em; color: var(--green-900); margin-bottom: .4em; }
-.hero h1 .h1-title { font-weight: 500; color: var(--ink-soft); font-size: .5em; white-space: nowrap; }
-.hero h1 em {
-  font-style: normal;
-  color: var(--green-700);
-  white-space: nowrap;
-}
+/* Name: one size, one colour, titles included */
+.hero h1 { font-family: var(--font-name); font-weight: 600; font-size: clamp(1.9rem, 4.2vw, 3.1rem); letter-spacing: -.025em; line-height: 1.15; color: var(--green-900); margin-bottom: .5em; text-wrap: balance; }
 
 .lead { font-size: 1.12rem; color: var(--ink-soft); max-width: 34rem; }
 
@@ -304,7 +299,7 @@ body.nav-open { overflow: hidden; }
 }
 .hero-quote cite { font-style: normal; font-size: .85rem; color: var(--accent-text); letter-spacing: .04em; }
 
-.hero-buttons { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0; }
+.hero-buttons { display: flex; flex-wrap: wrap; gap: .75rem; margin: 0 0 1.25rem; }
 
 .hero-badges {
   list-style: none; margin: 0; padding: 0;
@@ -319,7 +314,7 @@ body.nav-open { overflow: hidden; }
 }
 
 /* Hero load-in: a single gentle fade */
-.js .hero-text, .js .hero-visual { animation: heroIn 1.2s var(--ease) both; }
+.js .hero-text, .js .hero-visual, .js .hero-actions { animation: heroIn 1.2s var(--ease) both; }
 .js .hero-visual { animation-delay: .15s; }
 @keyframes heroIn { from { opacity: 0; } }
 .hero .reveal { opacity: 1 !important; transform: none !important; filter: none !important; }
@@ -785,7 +780,13 @@ h2.eyebrow { font-family: var(--font-body); line-height: 1.4; }
   .header-actions { order: 3; }
 
   .hero-panel { padding: 5rem 0 5.5rem; min-height: calc(100vh - var(--header-h) - var(--panel-gap)); display: flex; align-items: center; }
-  .hero-inner { grid-template-columns: 1.4fr .6fr; gap: 4.5rem; }
+  .hero-inner {
+    grid-template-columns: 1.4fr .6fr; column-gap: 4.5rem; row-gap: 2rem;
+    grid-template-areas: "text visual" "actions visual";
+  }
+  .hero-text { grid-area: text; align-self: end; }
+  .hero-visual { grid-area: visual; }
+  .hero-actions { grid-area: actions; align-self: start; }
   /* Title on top, intro text underneath (same scale as the process section) */
   .section-head { max-width: 46rem; margin-bottom: 2.75rem; }
   .section-head h2 { font-size: clamp(1.8rem, 3.6vw, 2.6rem); margin: 0 0 .9rem; }
@@ -836,14 +837,9 @@ html.locked .gate {
 .gate-card .btn { margin-top: .5rem; }
 .gate-error { min-height: 1.4em; margin: .75rem 0 0; color: #a33b2b; font-size: .9rem; font-weight: 500; }
 
-/* Long paragraphs justified – straight edges on both sides (headings, lists, form stay left) */
-.hero .lead,
-.collab-lead,
-.card p,
-#offerings .ethics-card p,
-.about-text > p:not(.eyebrow):not(.disclaimer),
-.process-first p,
-.journey p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: wrap; }
 
 /* Open Dialogue icon: two larger bubbles with a gap */
 .card-icon svg.icon-dialog { width: 34px; height: 34px; stroke-width: 1.45; }
+
+/* Form controls use the site font too */
+button, input, select, textarea { font-family: inherit; }
