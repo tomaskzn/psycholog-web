@@ -299,7 +299,7 @@ body.nav-open { overflow: hidden; }
 }
 .hero-quote cite { font-style: normal; font-size: .85rem; color: var(--accent-text); letter-spacing: .04em; }
 
-.hero-buttons { display: flex; flex-wrap: wrap; gap: .75rem; margin: 0; }
+.hero-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin: 0; }
 
 /* Hero load-in: a single gentle fade */
 .js .hero-text, .js .hero-visual, .js .hero-actions { animation: heroIn 1.2s var(--ease) both; }
@@ -775,6 +775,7 @@ h2.eyebrow { font-family: var(--font-body); line-height: 1.4; }
   .hero-text { grid-area: text; align-self: end; }
   .hero-visual { grid-area: visual; }
   .hero-actions { grid-area: actions; align-self: start; }
+  .hero-buttons { justify-content: flex-start; }
   /* Title on top, intro text underneath (same scale as the process section) */
   .section-head { max-width: 46rem; margin-bottom: 2.75rem; }
   .section-head h2 { font-size: clamp(1.8rem, 3.6vw, 2.6rem); margin: 0 0 .9rem; }
