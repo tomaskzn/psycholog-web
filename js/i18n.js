@@ -28,9 +28,10 @@ const translations = {
     "nav.cta": "Objednať sa",
     "nav.menu": "Menu",
 
-    "hero.lead": "Psychologické konzultácie s dospelými a dospievajúcimi, ktorí chcú podporiť svoje duševné zdravie, osobne aj online.",
+    "hero.lead": "Psychologické konzultácie s dospelými a dospievajúcimi, ktorí chcú podporiť svoje duševné zdravie.",
     "hero.cta1": "Objednať sa",
     "hero.cta2": "Ako pracujem",
+    "hero.cta3": "Osobne aj online",
     "hero.portraitAlt": "Portrét – Mgr. Táňa Garajová, PhD.",
 
     "quote.label": "Citát",
@@ -42,8 +43,8 @@ const translations = {
     "off.c1.t": "Jungiánska psychoterapia",
     "off.c1.d": "Môj prístup má korene v jungiánskej psychoterapii, ktorá pristupuje k vnútornému svetu človeka s úctou a kladie dôraz na rešpekt k vlastnej ceste každého z nás. Psychické a telesné symptómy chápe ako volanie duše vydať sa k hľadaniu rovnováhy medzi vonkajším a vnútorným, k hľadaniu dialógu medzi vedomým a nevedomým prežívaním.",
     "off.c2.t": "Otvorený dialóg",
-    "off.c2.d": "Pre moju prácu je dôležité aj vzdelanie v prístupe Otvorený dialóg. Tento prístup nevníma ťažké psychické stavy ako izolovanú poruchu jednotlivca, ale ako udalosť, ktorá sa odohráva vo vzťahovom systéme. Popri odbornom pohľade psychológa, či psychiatra je relevantný pohľad človeka v kríze, názor jeho blízkych, priateľov, či členov komunity. V dialógu sa rodia nové pohľady a riešenia.",
-    "off.ethics": "Som frekventantkou výcviku České společnosti pro analytickou psychologii, ktorý je certifikovaný Českou asociací pro psychoterapii. Som členkou Slovenskej spoločnosti analytickej psychológie. Riadim sa etickými princípmi Európskej asociácie pre psychoterapiu. Orientujem sa v problematike vekovej a genderovej rovnosti. Zaujímam sa o témy etnickej rovnosti, LGBTQ+ práv a problematiku klimatickej krízy. V osobnom aj pracovnom živote je pre mňa dôležité spoznávať učenie tibetského budhizmu.",
+    "off.c2.d": "Školila som sa aj v prístupe Otvorený dialóg. Tento prístup nevníma ťažké psychické stavy ako izolovanú poruchu jednotlivca, ale ako udalosť, ktorá sa odohráva vo vzťahovom systéme. Popri odbornom pohľade psychológa, či psychiatra je relevantný pohľad človeka v kríze, pohľad jeho blízkych a členov komunity. V dialógoch sa rodia nové pohľady a riešenia.",
+    "off.ethics": "<p>Som frekventantkou výcviku České společnosti pro analytickou psychologii, ktorý je certifikovaný Českou asociací pro psychoterapii. Som členkou Slovenskej spoločnosti analytickej psychológie. Riadim sa etickými princípmi Európskej asociácie pre psychoterapiu. Orientujem sa v problematike vekovej a genderovej rovnosti. Zaujímam sa o témy etnickej rovnosti, LGBTQ+ práv a problematiku klimatickej krízy.</p><p>V osobnom a pracovnom živote je pre mňa dôležité spoznávať učenie tibetského budhizmu.</p>",
 
     "about.eyebrow": "O mne",
     "about.p1": "Pred otvorením psychologickej praxe som ako výskumníčka a psychologička v zdravotníctve poznávala rôzne podoby starnutia a skúsenosť sexuality, zdravotného znevýhodnenia a osamelosti ľudí v druhej polovici života (neurológie FNUSA-ICRC, Institut výzkumu dětí, mládeže a rodiny FSS MUNI, Centrum pro výzkum stárnutí FSS MUNI).",
@@ -70,6 +71,8 @@ const translations = {
     "proc.first": "V úvodnej konzultácii zväčša hovoríme o tom, čo Vás privádza a zoznamujeme sa s Vaším príbehom. Na konci prvého stretnutia sa dohodneme na tom, akým spôsobom budeme spolu ďalej pracovať.",
     "proc.journey.t": "Ako si predstaviť spoločné konzultácie?",
     "proc.journey.d": "Pravidelnú spoluprácu v rámci našich konzultácií vnímam ako sprevádzanie na individuálnej ceste a zároveň ako spoločné putovanie. Počas tohto putovania pracujeme ako tím – vy ste expertkou alebo expertom na svoj život a mojou úlohou je starostlivosť o terapeutický proces. Vy do našej spolupráce prinášate svoju skúsenosť a ja prinášam prehlbujúce otázky, reflexie, asociácie, postupy. Spolu vytvárame liečivý proces, ktorý ponúka nové možnosti a perspektívy a odkrýva ďalšie východiská v putovaní.",
+    "proc.online.t": "Osobne alebo online?",
+    "proc.online.d": "Pracujem osobne aj online. Pre ľudí býva osobný kontakt veľmi dôležitý – umožňuje nám cítiť bezpečie, dôveru a vzájomnosť. Takéto podmienky terapeutického vzťahu dotvára aj fyzický kontakt a fyzický priestor. V živote však nastávajú situácie, kedy môže byť z rôznych dôvodov náročné cestovať. V týchto situáciách nám poskytujú online konzultácie cez videohovor flexibilný a dostupný spôsob podpory. Počas online stretnutí dbám o rovnakú mieru pozornosti a súkromia ako pri osobných stretnutiach.",
     "proc.len.l": "Dĺžka",
     "proc.len.d": "Konzultácie obvykle trvajú 45–50 minút, ak nie je vopred dohodnuté inak.",
     "proc.price.l": "Cena",
@@ -137,9 +140,10 @@ const translations = {
     "nav.cta": "Book a session",
     "nav.menu": "Menu",
 
-    "hero.lead": "Psychological counselling for adults and adolescents who wish to enhance their mental health, in person and online.",
+    "hero.lead": "Psychological counselling for adults and adolescents who wish to enhance their mental health.",
     "hero.cta1": "Book a session",
     "hero.cta2": "How I work",
+    "hero.cta3": "In person & online",
     "hero.portraitAlt": "Portrait – Táňa Garajová, PhD",
 
     "quote.label": "Quote",
@@ -152,7 +156,7 @@ const translations = {
     "off.c1.d": "My approach is rooted in Jungian psychotherapy, which treats a person’s inner world with deep respect and emphasises understanding for each individual’s own journey. It perceives psychological and physical symptoms as a call from the soul to set out in search of a balance between the external and the internal, to seek a dialogue between conscious and unconscious experience.",
     "off.c2.t": "Open Dialogue",
     "off.c2.d": "I have also received training in Open Dialogue Approach. This approach does not view severe mental health conditions as an isolated disorder of the individual, but as an event that unfolds within a relational system. In addition to the professional perspective of a psychologist or psychiatrist, the perspective of the person in crisis—as well as the views of their loved ones, friends, and community members—is also relevant. New perspectives and solutions emerge through dialogic conversations.",
-    "off.ethics": "I am a trainee with the Czech Society for Analytical Psychology, a programme certified by the Czech Association for Psychotherapy. I am a member of the Slovak Society for Analytical Psychology. I adhere to the ethical principles of the European Association for Psychotherapy. I specialise in issues of age and gender equality. And I am interested in the issues of ethnic equality, LGBTQ+ rights and the climate crisis. In both my personal and professional life, it is important for me to learn about the teachings of Tibetan Buddhism.",
+    "off.ethics": "<p>I am a trainee with the Czech Society for Analytical Psychology, a programme certified by the Czech Association for Psychotherapy. I am a member of the Slovak Society for Analytical Psychology. I adhere to the ethical principles of the European Association for Psychotherapy. I specialise in issues of age and gender equality. And I am interested in the issues of ethnic equality, LGBTQ+ rights and the climate crisis.</p><p>In both my personal and professional life, it is important for me to learn about the teachings of Tibetan Buddhism.</p>",
 
     "about.eyebrow": "About me",
     "about.p1": "Before opening my psychology practice, I worked as a researcher and psychologist in the healthcare sector, gaining insight into various aspects of ageing and sexuality, health-related disadvantages and loneliness among people in the second half of their lives (Neurology Department at FNUSA-ICRC, Institute for Research on Children, Youth and Family at the Faculty of Social Studies, Masaryk University, Centre for Ageing Research at the Faculty of Social Studies, Masaryk University, Brno, Czech Republic).",
@@ -179,6 +183,8 @@ const translations = {
     "proc.first": "In the initial consultation, we usually discuss what has brought you here and get to know your story. At the end of the first session, we agree on how we will continue to work together.",
     "proc.journey.t": "What can you expect from our consultations?",
     "proc.journey.d": "I see our regular consultations as both accompanying you on your individual journey and as a shared journey. During this journey, we work as a team – you are the expert on your own life, and my role is to facilitate the therapeutic process. You bring your experience to our collaboration, and I contribute probing questions, reflections, associations and techniques. Together, we create a healing process that offers new possibilities and perspectives and reveals further avenues on your journey.",
+    "proc.online.t": "In person or online?",
+    "proc.online.d": "I work both in person and online. Personal contact is often very important to people – it allows us to feel safety, trust and mutuality. Physical presence and a shared physical space also help shape these conditions of the therapeutic relationship. In life, however, there are situations when travelling can be difficult for various reasons. In such situations, online consultations via video call offer a flexible and accessible form of support. During online sessions, I take the same care over attention and privacy as in face-to-face meetings.",
     "proc.len.l": "Length",
     "proc.len.d": "Sessions usually last 45–50 minutes unless agreed otherwise in advance.",
     "proc.price.l": "Price",
